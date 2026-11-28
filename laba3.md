@@ -1,28 +1,3 @@
----
-marp: true
-theme: default
-paginate: true
-header: 'Методические рекомендации по аудиту ИБ'
-footer: '2026'
-math: mathjax
-style: |
-  section {
-    font-size: 22px;
-  }
-  section.lead h1, section.lead h2 {
-    text-align: center;
-  }
-  table {
-    font-size: 18px;
-  }
-  blockquote {
-    background: #f5f5f5;
-    border-left: 4px solid #0366d6;
-    padding: 8px 16px;
-    margin: 12px 0;
-  }
----
-
 <!-- _class: lead -->
 # Методические рекомендации
 ## по проведению аудита информационной безопасности
